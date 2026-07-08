@@ -1,0 +1,96 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Container */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+/* Heading */
+
+.title{
+    text-align:center;
+    color:#1e293b;
+    margin-bottom:35px;
+    font-size:36px;
+    font-weight:600;
+}
+
+/* Grid */
+
+.student-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* Card */
+
+.student-card{
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s ease;
+    border-top:6px solid #2563eb;
+}
+
+.student-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+/* Name */
+
+.student-card h2{
+    color:#2563eb;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+/* Info */
+
+.info{
+    margin-bottom:15px;
+}
+
+.info span{
+    display:block;
+    color:#64748b;
+    font-size:14px;
+    font-weight:500;
+}
+
+.info p{
+    color:#1e293b;
+    font-size:18px;
+    font-weight:600;
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+.title{
+    font-size:28px;
+}
+
+.student-card{
+    padding:20px;
+}
+
+}
